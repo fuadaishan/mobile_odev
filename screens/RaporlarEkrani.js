@@ -169,7 +169,43 @@ const RaporlarEkrani = () => {
           </View>
         </View>
 
-        
+        {/* Additional Stats */}
+        <View style={styles.additionalStatsContainer}>
+          <View style={styles.additionalStatItem}>
+            <View style={styles.additionalStatLeft}>
+              <View>
+                <Text style={styles.additionalStatLabel}>Ortalama Seans</Text>
+                <Text style={styles.additionalStatSubLabel}>Per Pomodoro</Text>
+              </View>
+            </View>
+            <Text style={styles.additionalStatValue}>{stats.avgFocusTime} dk</Text>
+          </View>
+
+          <View style={styles.additionalStatItem}>
+            <View style={styles.additionalStatLeft}>
+              <View>
+                <Text style={styles.additionalStatLabel}>En İyi Seri</Text>
+                <Text style={styles.additionalStatSubLabel}>Ardışık günler</Text>
+              </View>
+            </View>
+            <Text style={styles.additionalStatValue}>{stats.bestStreak} gün</Text>
+          </View>
+
+          <View style={styles.additionalStatItem}>
+            <View style={styles.additionalStatLeft}>
+              <View>
+                <Text style={styles.additionalStatLabel}>Dikkat Dağınıklığı</Text>
+                <Text style={styles.additionalStatSubLabel}>Toplam kesinti</Text>
+              </View>
+            </View>
+            <Text style={[styles.additionalStatValue, { color: '#F44336' }]}>
+              {stats.totalDistractions}
+            </Text>
+          </View>
+        </View>
+      {/* </Animated.View> */}
+
+      
 
       <View style={styles.footer}>
         <Text style={styles.footerText}>
