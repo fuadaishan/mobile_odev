@@ -215,7 +215,37 @@ const Grafikler = ({ sessions, stats }) => {
         </Text>
       </View>
 
-      
+      {/* Insights Section */}
+      <View style={styles.insightsContainer}>
+        <Text style={styles.insightsTitle}>Öngörüler</Text>
+        
+        {stats.todayTotal > 0 && (
+          <View style={styles.insightItem}>
+            <Text style={styles.insightText}>
+              Bugün harika gidiyorsunuz! {stats.todayTotal} dakika odaklandınız.
+            </Text>
+          </View>
+        )}
+        
+        {stats.bestStreak >= 3 && (
+          <View style={styles.insightItem}>
+            <Text style={styles.insightText}>
+              {stats.bestStreak} günlük seriniz var! Devam edin!
+            </Text>
+          </View>
+        )}
+        
+        {stats.totalDistractions > 0 && stats.totalPomodoros > 0 && (
+          <View style={styles.insightItem}>
+            <Text style={styles.insightText}>
+              Pomodoro başına ortalama {(stats.totalDistractions / stats.totalPomodoros).toFixed(1)} kesinti.
+              {stats.totalDistractions / stats.totalPomodoros < 2 
+                ? ' Harika bir odaklanma!' 
+                : ' Dikkat dağınıklıklarını azaltmaya çalışın.'}
+            </Text>
+          </View>
+        )}
+      </View>
     </View>
   );
 };
