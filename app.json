@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "odakizleyici",
+    "slug": "snack-e9c78337-8838-469d-bdaa-e27d79240283",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.snacke9c783378838469dbdaae27d79240283"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.snacke9c783378838469dbdaae27d79240283"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
