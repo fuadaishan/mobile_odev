@@ -205,7 +205,20 @@ const RaporlarEkrani = () => {
         </View>
       {/* </Animated.View> */}
 
-      
+      {/* Charts Section */}
+      {sessions.length > 0 ? (
+        <View style={styles.chartsSection}>
+          <Grafikler sessions={sessions} stats={stats} />
+        </View>
+      ) : (
+        <View style={styles.noDataContainer}>
+          <Text style={styles.noDataText}>Henüz veri yok</Text>
+          <Text style={styles.noDataDescription}>
+            Ana sayfadan bir odaklanma seansı başlatarak{'\n'}
+            raporlarınızı oluşturun ve ilerlemenizi takip edin!
+          </Text>
+        </View>
+      )}
 
       <View style={styles.footer}>
         <Text style={styles.footerText}>
